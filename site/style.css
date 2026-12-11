@@ -162,7 +162,7 @@ h2 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; fon
 .card h3 { margin: 0; font-family: var(--display); font-size: 22px; font-weight: 700; }
 .card .tag { font-family: var(--mono); font-size: 11px; color: var(--tint, var(--pink)); text-transform: uppercase; letter-spacing: 0.08em; }
 .card p { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
-.card .links { display: flex; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+.card .links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line); }
 .card .links a {
   display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: #e2e8f0;
   padding: 6px 12px; border-radius: 999px; transition: background 0.2s, color 0.2s;
