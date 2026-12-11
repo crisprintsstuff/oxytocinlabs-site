@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oxytocin Labs: creative and practical software, made in the open</title>
-  <meta name="description" content="Oxytocin Labs makes OxyBrush, OxyCharacter, OxyLayer, OxyPixel and more: 3D sculpting, character, image and pixel-art tools, plus utilities for developers and communities.">
+  <meta name="description" content="Explore Oxytocin Labs apps and tools for 3D sculpting, character creation, garment design, image editing, pixel art, and export checks.">
   <link rel="canonical" href="https://oxytocin.tools/">
   <meta name="theme-color" content="#050505">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oxytocin.tools/">
   <meta property="og:title" content="Oxytocin Labs">
-  <meta property="og:description" content="Creative and practical software, made in the open: OxyBrush, OxyCharacter, OxyLayer, OxyPixel and more.">
+  <meta property="og:description" content="Explore OxyStudio, OxyBrush, OxyCharacter, OxyDesigner, and the rest of the Oxytocin Labs suite.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
   <!-- Icons used on the page (shapes from Lucide, ISC license). -->
@@ -67,7 +67,7 @@
       <div class="wrap">
         <span class="pill"><span class="dot"></span>Independent software studio</span>
         <h1>Tools made with <span class="text-gradient">care</span>.</h1>
-        <p class="lead">Oxytocin Labs builds creative and practical software: 3D sculpting and character tools, image and pixel-art editors, and utilities for developers and communities. Most of it is written in Rust, and all of it is developed in the open on GitHub.</p>
+        <p class="lead">Oxytocin Labs makes tools for 3D sculpting, character creation, garment design, image editing, and pixel art, plus utilities for developers and communities. Most of it is written in Rust, and all of it is developed in the open on GitHub.</p>
         <div class="cta">
           <a class="btn primary large" href="#apps">Browse the apps <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn ghost glass large" href="https://discord.gg/Vfm7Km7xvG" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-chat"/></svg>Join the Discord</a>
@@ -82,7 +82,7 @@
             <div class="eyebrow">The apps</div>
             <h2>Everything we make</h2>
           </div>
-          <p>Each app has its own repository with downloads, a changelog and a place to report issues.</p>
+          <p>Find downloads and source code for the Oxy suite.</p>
         </div>
         <div class="filters" role="group" aria-label="Filter apps">
           <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -92,27 +92,65 @@
           <button type="button" data-filter="util" aria-pressed="false">Utilities</button>
         </div>
         <div class="grid">
+          <article class="card glass t-blue" data-category="util">
+            <div class="icon glass"><svg aria-hidden="true"><use href="#i-grid"/></svg></div>
+            <div>
+              <div class="tag">Suite launcher</div>
+              <h3>OxyStudio</h3>
+            </div>
+            <p>Install, launch, and update Oxy apps and tools from one desktop library. Reopen recent projects in the app that saved them.</p>
+            <div class="links">
+              <a href="https://github.com/crisprintsstuff/OxyStudio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a href="https://github.com/crisprintsstuff/OxyStudio/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
+            </div>
+          </article>
           <article class="card glass t-pink" data-category="3d">
             <div class="icon glass"><svg aria-hidden="true"><use href="#i-brush"/></svg></div>
             <div>
-              <div class="tag">3D sculpting</div>
+              <div class="tag">3D sculpting · Stable</div>
               <h3>OxyBrush</h3>
             </div>
-            <p>Sculpt 3D models like digital clay: subdivision levels, dynamic detail, retopology, vertex color and posing, with glTF, OBJ, STL and PLY export.</p>
+            <p>Sculpt with subdivision levels and dynamic detail, paint vertex colors, rebuild topology, and preview mesh reduction with Decimate.</p>
             <div class="links">
               <a href="https://github.com/crisprintsstuff/OxyBrush" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
               <a href="https://github.com/crisprintsstuff/OxyBrush/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
             </div>
           </article>
+          <article class="card glass t-blue" data-category="3d">
+            <div class="icon glass"><svg aria-hidden="true"><use href="#i-brush"/></svg></div>
+            <div>
+              <div class="tag">3D sculpting · Beta</div>
+              <h3>OxyBrush Beta</h3>
+            </div>
+            <p>Try editable SDF modeling, fur grooming, and OxyPose rigging. Install the desktop beta alongside Stable, or try the browser preview.</p>
+            <div class="links">
+              <a href="https://github.com/crisprintsstuff/OxyBrush-Beta" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a href="https://github.com/crisprintsstuff/OxyBrush-Beta/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
+              <a href="https://crisprintsstuff.github.io/OxyBrush-Beta/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-arrow"/></svg>Web preview</a>
+            </div>
+          </article>
           <article class="card glass t-purple" data-category="3d">
             <div class="icon glass"><svg aria-hidden="true"><use href="#i-person"/></svg></div>
             <div>
-              <div class="tag">3D characters</div>
+              <div class="tag">3D characters · Alpha</div>
               <h3>OxyCharacter</h3>
             </div>
-            <p>Parametric character creator: shape a base human with sliders, refit its skeleton automatically, dress it, and export a rigged glTF.</p>
+            <p>Shape and dress a rigged human, save reusable shapes and poses, and export rigged glTF or continue sculpting in OxyBrush Beta.</p>
             <div class="links">
               <a href="https://github.com/crisprintsstuff/OxyCharacter" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a href="https://github.com/crisprintsstuff/OxyCharacter/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
+            </div>
+          </article>
+          <article class="card glass t-pink" data-category="3d">
+            <div class="icon glass"><svg aria-hidden="true"><use href="#i-layers"/></svg></div>
+            <div>
+              <div class="tag">Garment design · Pre-alpha</div>
+              <h3>OxyDesigner</h3>
+            </div>
+            <p>Draft 2D sewing patterns, sew and drape them on a 3D avatar, and export the garment as glTF or OBJ.</p>
+            <div class="links">
+              <a href="https://github.com/crisprintsstuff/OxyDesigner" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a href="https://github.com/crisprintsstuff/OxyDesigner/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
             </div>
           </article>
           <article class="card glass t-blue" data-category="dev">
@@ -121,10 +159,22 @@
               <div class="tag">Pipeline tool</div>
               <h3>OxyConvert</h3>
             </div>
-            <p>Desktop studio and command-line tool that turns scripts, macros and plugins from other sculpting tools into OxyBrush plugins.</p>
+            <p>Convert supported sculpting scripts and macros into OxyBrush add-ons. Open, validate, and repackage existing add-ons, including WebAssembly packages.</p>
             <div class="links">
               <a href="https://github.com/crisprintsstuff/OxyConvert" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
               <a href="https://github.com/crisprintsstuff/OxyConvert/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
+            </div>
+          </article>
+          <article class="card glass t-purple" data-category="util">
+            <div class="icon glass"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
+            <div>
+              <div class="tag">Export inspection</div>
+              <h3>OxyInspect</h3>
+            </div>
+            <p>Check GLB, OBJ, and STL exports, preview sprite sheet frames and animations, and copy findings for handoff.</p>
+            <div class="links">
+              <a href="https://github.com/crisprintsstuff/OxyInspect" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a href="https://github.com/crisprintsstuff/OxyInspect/releases" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-down"/></svg>Releases</a>
             </div>
           </article>
           <article class="card glass t-pink" data-category="2d">
